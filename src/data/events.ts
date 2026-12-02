@@ -2770,6 +2770,7 @@ export const EVENTS: HyroxEvent[] = [
     endDate: "2026-12-06",
     venue: "Fiera Milano (Rho)",
     venueAddress: "Strada Statale del Sempione 28, 20017 Rho MI, Italy",
+    courseMapUrl: "https://hyrox.com/wp-content/uploads/2026/12/Milan-Venue-Map-scaled-1.webp",
     officialUrl: HYROX_OFFICIAL,
     confirmed: true,
     region: "EU",
