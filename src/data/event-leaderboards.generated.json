@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T16:32:00.061Z",
+  "generatedAt": "2026-12-07T16:38:21.705Z",
   "resyncDays": 21,
   "note": "Provisional leaderboards synced from results.hyrox.com. Always queried with an explicit sex filter, because unfiltered division listings interleave categories and are not in finish order. Editorial data in event-results.ts takes precedence over anything here.",
   "races": {
@@ -78067,7 +78067,7 @@
       "year": 2026,
       "city": "Dallas",
       "season": "season-9",
-      "syncedAt": "2026-11-30",
+      "syncedAt": "2026-12-07",
       "raceEndDate": "2026-11-22",
       "totalFinishers": 13356,
       "divisions": [
@@ -78922,14 +78922,14 @@
           ]
         }
       ],
-      "previousSyncedAt": "2026-11-23"
+      "previousSyncedAt": "2026-11-30"
     },
     "2026/guangzhou": {
       "slug": "guangzhou",
       "year": 2026,
       "city": "Guangzhou",
       "season": "season-9",
-      "syncedAt": "2026-11-30",
+      "syncedAt": "2026-12-07",
       "raceEndDate": "2026-11-22",
       "totalFinishers": 3774,
       "divisions": [
@@ -79786,14 +79786,14 @@
           ]
         }
       ],
-      "previousSyncedAt": "2026-11-23"
+      "previousSyncedAt": "2026-11-30"
     },
     "2026/poznan": {
       "slug": "poznan",
       "year": 2026,
       "city": "Poznań",
       "season": "season-9",
-      "syncedAt": "2026-11-30",
+      "syncedAt": "2026-12-07",
       "raceEndDate": "2026-11-22",
       "totalFinishers": 5126,
       "divisions": [
@@ -79826,9 +79826,9 @@
             },
             {
               "rank": 3,
-              "name": "Jorg (GBR) Gurney",
+              "name": "Jorg (SCO) Gurney",
               "time": "0:55:17",
-              "country": "GBR",
+              "country": "SCO",
               "ageGroup": "25-29"
             },
             {
@@ -80187,7 +80187,7 @@
             },
             {
               "rank": 6,
-              "name": "Jay Hogan, Darragh Okeeffe",
+              "name": "Jay Hogan, Darragh O'Keeffe",
               "time": "0:52:02",
               "country": null,
               "ageGroup": "16-24"
@@ -80648,14 +80648,14 @@
           ]
         }
       ],
-      "previousSyncedAt": "2026-11-23"
+      "previousSyncedAt": "2026-11-30"
     },
     "2026/rio-de-janeiro": {
       "slug": "rio-de-janeiro",
       "year": 2026,
       "city": "Rio de Janeiro",
       "season": "season-9",
-      "syncedAt": "2026-11-30",
+      "syncedAt": "2026-12-07",
       "raceEndDate": "2026-11-21",
       "totalFinishers": 4681,
       "divisions": [
@@ -81514,16 +81514,16 @@
           ]
         }
       ],
-      "previousSyncedAt": "2026-11-23"
+      "previousSyncedAt": "2026-11-30"
     },
     "2026/utrecht": {
       "slug": "utrecht",
       "year": 2026,
       "city": "Utrecht",
       "season": "season-9",
-      "syncedAt": "2026-11-30",
+      "syncedAt": "2026-12-07",
       "raceEndDate": "2026-11-29",
-      "totalFinishers": 8557,
+      "totalFinishers": 8761,
       "divisions": [
         {
           "division": "Pro Men",
@@ -81533,7 +81533,7 @@
           ],
           "note": null,
           "isTeam": false,
-          "fieldSize": 471,
+          "fieldSize": 472,
           "fieldSizeExact": true,
           "fastestTime": "0:55:38",
           "medianTime": "1:23:06",
@@ -81788,10 +81788,10 @@
           ],
           "note": null,
           "isTeam": false,
-          "fieldSize": 1166,
+          "fieldSize": 1370,
           "fieldSizeExact": true,
           "fastestTime": "1:03:58",
-          "medianTime": "1:33:45",
+          "medianTime": "1:35:18",
           "top": [
             {
               "rank": 1,
@@ -82043,10 +82043,10 @@
           ],
           "note": null,
           "isTeam": true,
-          "fieldSize": 2165,
+          "fieldSize": 2164,
           "fieldSizeExact": true,
           "fastestTime": "0:52:31",
-          "medianTime": "1:14:43",
+          "medianTime": "1:14:41",
           "top": [
             {
               "rank": 1,
@@ -82370,6 +82370,1730 @@
               "rank": 10,
               "name": "Ilona Spierings, Naomi Van Den Berg, Marjorie Borger, Natascha Groels",
               "time": "1:07:39",
+              "country": null,
+              "ageGroup": "U40"
+            }
+          ]
+        }
+      ],
+      "previousSyncedAt": "2026-11-30"
+    },
+    "2026/anaheim": {
+      "slug": "anaheim",
+      "year": 2026,
+      "city": "Anaheim",
+      "season": "season-9",
+      "syncedAt": "2026-12-07",
+      "raceEndDate": "2026-12-06",
+      "totalFinishers": 10341,
+      "divisions": [
+        {
+          "division": "Pro Men",
+          "sex": "M",
+          "sourceIds": [
+            "HPRO_LR3MS4JI1A6B"
+          ],
+          "note": null,
+          "isTeam": false,
+          "fieldSize": 426,
+          "fieldSizeExact": true,
+          "fastestTime": "0:56:59",
+          "medianTime": "1:28:04",
+          "top": [
+            {
+              "rank": 1,
+              "name": "Ryan (USA) Callahan",
+              "time": "0:56:59",
+              "country": "USA",
+              "ageGroup": "35-39"
+            },
+            {
+              "rank": 2,
+              "name": "Greyson (USA) Kilgore",
+              "time": "0:57:50",
+              "country": "USA",
+              "ageGroup": "30-34"
+            },
+            {
+              "rank": 3,
+              "name": "Macklin (USA) Kortebein",
+              "time": "0:58:16",
+              "country": "USA",
+              "ageGroup": "25-29"
+            },
+            {
+              "rank": 4,
+              "name": "Isaac (CAN) Sanderson",
+              "time": "1:00:27",
+              "country": "CAN",
+              "ageGroup": "25-29"
+            },
+            {
+              "rank": 5,
+              "name": "Chase (USA) Smith",
+              "time": "1:00:46",
+              "country": "USA",
+              "ageGroup": "30-34"
+            },
+            {
+              "rank": 6,
+              "name": "Grady (USA) Jackson",
+              "time": "1:01:55",
+              "country": "USA",
+              "ageGroup": "35-39"
+            },
+            {
+              "rank": 7,
+              "name": "Rhett (USA) Nelson",
+              "time": "1:03:17",
+              "country": "USA",
+              "ageGroup": "35-39"
+            },
+            {
+              "rank": 8,
+              "name": "Maceo (USA) Munoz",
+              "time": "1:03:25",
+              "country": "USA",
+              "ageGroup": "25-29"
+            },
+            {
+              "rank": 9,
+              "name": "Elijah (USA) Hollenkamp",
+              "time": "1:03:37",
+              "country": "USA",
+              "ageGroup": "25-29"
+            },
+            {
+              "rank": 10,
+              "name": "Kristopher (USA) Mendoza",
+              "time": "1:04:25",
+              "country": "USA",
+              "ageGroup": "35-39"
+            }
+          ]
+        },
+        {
+          "division": "Pro Women",
+          "sex": "W",
+          "sourceIds": [
+            "HPRO_LR3MS4JI1A6B"
+          ],
+          "note": null,
+          "isTeam": false,
+          "fieldSize": 271,
+          "fieldSizeExact": true,
+          "fastestTime": "0:59:14",
+          "medianTime": "1:32:04",
+          "top": [
+            {
+              "rank": 1,
+              "name": "Madelyn (CAN) Eybergen",
+              "time": "0:59:14",
+              "country": "CAN",
+              "ageGroup": "25-29"
+            },
+            {
+              "rank": 2,
+              "name": "Kris (USA) Azar",
+              "time": "1:04:18",
+              "country": "USA",
+              "ageGroup": "30-34"
+            },
+            {
+              "rank": 3,
+              "name": "Chelsea (CAN) Ribeiro",
+              "time": "1:04:59",
+              "country": "CAN",
+              "ageGroup": "25-29"
+            },
+            {
+              "rank": 4,
+              "name": "Mackinly (USA) Kifer",
+              "time": "1:05:25",
+              "country": "USA",
+              "ageGroup": "25-29"
+            },
+            {
+              "rank": 5,
+              "name": "Dinorah (MEX) Garza",
+              "time": "1:05:51",
+              "country": "MEX",
+              "ageGroup": "30-34"
+            },
+            {
+              "rank": 6,
+              "name": "Danielle (USA) Christy",
+              "time": "1:06:20",
+              "country": "USA",
+              "ageGroup": "35-39"
+            },
+            {
+              "rank": 7,
+              "name": "Madison (USA) Russell",
+              "time": "1:06:45",
+              "country": "USA",
+              "ageGroup": "35-39"
+            },
+            {
+              "rank": 8,
+              "name": "Makenzi (USA) Laporte",
+              "time": "1:06:51",
+              "country": "USA",
+              "ageGroup": "16-24"
+            },
+            {
+              "rank": 9,
+              "name": "Lara (USA) Carrion",
+              "time": "1:07:02",
+              "country": "USA",
+              "ageGroup": "16-24"
+            },
+            {
+              "rank": 10,
+              "name": "Bonnie (USA) Keating",
+              "time": "1:07:06",
+              "country": "USA",
+              "ageGroup": "40-44"
+            }
+          ]
+        },
+        {
+          "division": "Open Men",
+          "sex": "M",
+          "sourceIds": [
+            "H_SNA26_OVERALL"
+          ],
+          "note": null,
+          "isTeam": false,
+          "fieldSize": 2272,
+          "fieldSizeExact": true,
+          "fastestTime": "0:59:22",
+          "medianTime": "1:37:02",
+          "top": [
+            {
+              "rank": 1,
+              "name": "Zayne (USA) Hayes",
+              "time": "0:59:22",
+              "country": "USA",
+              "ageGroup": "25-29"
+            },
+            {
+              "rank": 2,
+              "name": "Tjon (USA) Belchenko",
+              "time": "1:00:17",
+              "country": "USA",
+              "ageGroup": "30-34"
+            },
+            {
+              "rank": 3,
+              "name": "Victor Manuel (MEX) Valle Alaniz",
+              "time": "1:00:29",
+              "country": "MEX",
+              "ageGroup": "35-39"
+            },
+            {
+              "rank": 4,
+              "name": "Romain (BRA) Delavignette",
+              "time": "1:00:57",
+              "country": "BRA",
+              "ageGroup": "25-29"
+            },
+            {
+              "rank": 5,
+              "name": "Cody (USA) Forman",
+              "time": "1:01:02",
+              "country": "USA",
+              "ageGroup": "30-34"
+            },
+            {
+              "rank": 6,
+              "name": "Kevin (USA) Le",
+              "time": "1:01:11",
+              "country": "USA",
+              "ageGroup": "30-34"
+            },
+            {
+              "rank": 7,
+              "name": "Sebastian (USA) Smith",
+              "time": "1:01:42",
+              "country": "USA",
+              "ageGroup": "30-34"
+            },
+            {
+              "rank": 8,
+              "name": "Shane (AUS) Linnan",
+              "time": "1:03:07",
+              "country": "AUS",
+              "ageGroup": "35-39"
+            },
+            {
+              "rank": 9,
+              "name": "Cesar (USA) Rangel",
+              "time": "1:04:09",
+              "country": "USA",
+              "ageGroup": "35-39"
+            },
+            {
+              "rank": 10,
+              "name": "Quique (AND) Fuentes",
+              "time": "1:04:13",
+              "country": "AND",
+              "ageGroup": "35-39"
+            }
+          ]
+        },
+        {
+          "division": "Open Women",
+          "sex": "W",
+          "sourceIds": [
+            "H_SNA26_OVERALL"
+          ],
+          "note": null,
+          "isTeam": false,
+          "fieldSize": 2190,
+          "fieldSizeExact": true,
+          "fastestTime": "1:07:53",
+          "medianTime": "1:45:30",
+          "top": [
+            {
+              "rank": 1,
+              "name": "Helena (ESP) Garcia Escudero",
+              "time": "1:07:53",
+              "country": "ESP",
+              "ageGroup": "30-34"
+            },
+            {
+              "rank": 2,
+              "name": "Bella (USA) Bueno",
+              "time": "1:08:27",
+              "country": "USA",
+              "ageGroup": "16-24"
+            },
+            {
+              "rank": 3,
+              "name": "Regina (USA) Stone",
+              "time": "1:09:04",
+              "country": "USA",
+              "ageGroup": "30-34"
+            },
+            {
+              "rank": 4,
+              "name": "Lindsay (USA) Lee",
+              "time": "1:09:59",
+              "country": "USA",
+              "ageGroup": "40-44"
+            },
+            {
+              "rank": 5,
+              "name": "Tracey (USA) Didinger",
+              "time": "1:10:14",
+              "country": "USA",
+              "ageGroup": "35-39"
+            },
+            {
+              "rank": 6,
+              "name": "Holly (USA) Hudson",
+              "time": "1:10:24",
+              "country": "USA",
+              "ageGroup": "30-34"
+            },
+            {
+              "rank": 7,
+              "name": "Erin (USA) Beck",
+              "time": "1:10:31",
+              "country": "USA",
+              "ageGroup": "40-44"
+            },
+            {
+              "rank": 8,
+              "name": "Melanie (USA) Worley",
+              "time": "1:10:36",
+              "country": "USA",
+              "ageGroup": "30-34"
+            },
+            {
+              "rank": 9,
+              "name": "Christy (USA) Richter",
+              "time": "1:11:22",
+              "country": "USA",
+              "ageGroup": "35-39"
+            },
+            {
+              "rank": 10,
+              "name": "Eryn (USA) Burke",
+              "time": "1:11:22",
+              "country": "USA",
+              "ageGroup": "16-24"
+            }
+          ]
+        },
+        {
+          "division": "Pro Doubles Men",
+          "sex": "M",
+          "sourceIds": [
+            "HDP_LR3MS4JI1A6C"
+          ],
+          "note": null,
+          "isTeam": true,
+          "fieldSize": 347,
+          "fieldSizeExact": true,
+          "fastestTime": "0:54:06",
+          "medianTime": "1:15:05",
+          "top": [
+            {
+              "rank": 1,
+              "name": "Christopher MonPere, Blake Mistretta",
+              "time": "0:54:06",
+              "country": null,
+              "ageGroup": "35-39"
+            },
+            {
+              "rank": 2,
+              "name": "Joe Stacy, Justin Crichlow",
+              "time": "0:55:11",
+              "country": null,
+              "ageGroup": "30-34"
+            },
+            {
+              "rank": 3,
+              "name": "Gregory O'Brien, Wade Critides",
+              "time": "0:56:06",
+              "country": null,
+              "ageGroup": "35-39"
+            },
+            {
+              "rank": 4,
+              "name": "Benjamin Davies, Hunter Auch",
+              "time": "0:56:25",
+              "country": null,
+              "ageGroup": "25-29"
+            },
+            {
+              "rank": 5,
+              "name": "Noah Hennings, Cole Mueller",
+              "time": "0:56:40",
+              "country": null,
+              "ageGroup": "25-29"
+            },
+            {
+              "rank": 6,
+              "name": "Rodolfo Valdez, ISIDRO VALDEZ",
+              "time": "0:56:46",
+              "country": null,
+              "ageGroup": "30-34"
+            },
+            {
+              "rank": 7,
+              "name": "Aaron Nowlin, Jon Clark",
+              "time": "0:56:59",
+              "country": null,
+              "ageGroup": "50-54"
+            },
+            {
+              "rank": 8,
+              "name": "Tanner Hendrix, Ryan Damico",
+              "time": "0:57:08",
+              "country": null,
+              "ageGroup": "25-29"
+            },
+            {
+              "rank": 9,
+              "name": "Mauricio Del Cid Breton, Ivan Rafael Rodriguez Bernal",
+              "time": "0:57:11",
+              "country": null,
+              "ageGroup": "30-34"
+            },
+            {
+              "rank": 10,
+              "name": "Akio Ohtake-Gordon, Aaron Bronson",
+              "time": "0:57:42",
+              "country": null,
+              "ageGroup": "30-34"
+            }
+          ]
+        },
+        {
+          "division": "Pro Doubles Women",
+          "sex": "W",
+          "sourceIds": [
+            "HDP_LR3MS4JI1A6C"
+          ],
+          "note": null,
+          "isTeam": true,
+          "fieldSize": 267,
+          "fieldSizeExact": true,
+          "fastestTime": "0:58:44",
+          "medianTime": "1:25:46",
+          "top": [
+            {
+              "rank": 1,
+              "name": "Briana Carbonell, Nadine Fadelle",
+              "time": "0:58:44",
+              "country": null,
+              "ageGroup": "35-39"
+            },
+            {
+              "rank": 2,
+              "name": "Maria Fecik, Lianne Girard",
+              "time": "0:59:12",
+              "country": null,
+              "ageGroup": "35-39"
+            },
+            {
+              "rank": 3,
+              "name": "Brittany Weiss, Julia Kleinhample",
+              "time": "0:59:50",
+              "country": null,
+              "ageGroup": "30-34"
+            },
+            {
+              "rank": 4,
+              "name": "Carli Herrera, Kyra Funk",
+              "time": "1:00:47",
+              "country": null,
+              "ageGroup": "16-24"
+            },
+            {
+              "rank": 5,
+              "name": "Maryn Hardison, Jodi States",
+              "time": "1:00:57",
+              "country": null,
+              "ageGroup": "35-39"
+            },
+            {
+              "rank": 6,
+              "name": "Kris Azar, Kirsten Tackett",
+              "time": "1:01:06",
+              "country": null,
+              "ageGroup": "30-34"
+            },
+            {
+              "rank": 7,
+              "name": "Erin Beck, Haly Herrera",
+              "time": "1:01:18",
+              "country": null,
+              "ageGroup": "35-39"
+            },
+            {
+              "rank": 8,
+              "name": "Karyn Guidry, Sierra Baker",
+              "time": "1:01:34",
+              "country": null,
+              "ageGroup": "30-34"
+            },
+            {
+              "rank": 9,
+              "name": "Victoria Fennema, Easton Langstaff",
+              "time": "1:02:11",
+              "country": null,
+              "ageGroup": "35-39"
+            },
+            {
+              "rank": 10,
+              "name": "Madeleine McIlroy, Bri Ungania",
+              "time": "1:03:46",
+              "country": null,
+              "ageGroup": "16-24"
+            }
+          ]
+        },
+        {
+          "division": "Doubles Men",
+          "sex": "M",
+          "sourceIds": [
+            "HD_SNA26_OVERALL"
+          ],
+          "note": null,
+          "isTeam": true,
+          "fieldSize": 1946,
+          "fieldSizeExact": true,
+          "fastestTime": "0:56:08",
+          "medianTime": "1:27:01",
+          "top": [
+            {
+              "rank": 1,
+              "name": "Brandon Jao, Ryan Jao",
+              "time": "0:56:08",
+              "country": null,
+              "ageGroup": "25-29"
+            },
+            {
+              "rank": 2,
+              "name": "Alex Johnson, Daniel Gutierrez",
+              "time": "0:56:32",
+              "country": null,
+              "ageGroup": "25-29"
+            },
+            {
+              "rank": 3,
+              "name": "Quinn Rawdin, Hunter Ancich",
+              "time": "0:57:22",
+              "country": null,
+              "ageGroup": "25-29"
+            },
+            {
+              "rank": 4,
+              "name": "Beau Gregorios, Keith Caddy",
+              "time": "0:57:36",
+              "country": null,
+              "ageGroup": "30-34"
+            },
+            {
+              "rank": 5,
+              "name": "Borce Atanasov, Brandon Huff",
+              "time": "0:57:55",
+              "country": null,
+              "ageGroup": "35-39"
+            },
+            {
+              "rank": 6,
+              "name": "Richard Court, Andrew Court",
+              "time": "0:57:56",
+              "country": null,
+              "ageGroup": "30-34"
+            },
+            {
+              "rank": 7,
+              "name": "João Miyao, Paulo Miyao",
+              "time": "0:58:02",
+              "country": null,
+              "ageGroup": "35-39"
+            },
+            {
+              "rank": 8,
+              "name": "Giovanni Sabatasso, Blake Nuttall",
+              "time": "0:58:06",
+              "country": null,
+              "ageGroup": "30-34"
+            },
+            {
+              "rank": 9,
+              "name": "Shane Brown, James Dietler-Bennion",
+              "time": "0:58:06",
+              "country": null,
+              "ageGroup": "30-34"
+            },
+            {
+              "rank": 10,
+              "name": "Yohan Cho, Stephen Yang",
+              "time": "0:58:07",
+              "country": null,
+              "ageGroup": "25-29"
+            }
+          ]
+        },
+        {
+          "division": "Doubles Women",
+          "sex": "W",
+          "sourceIds": [
+            "HD_SNA26_OVERALL"
+          ],
+          "note": null,
+          "isTeam": true,
+          "fieldSize": 2458,
+          "fieldSizeExact": true,
+          "fastestTime": "1:02:11",
+          "medianTime": "1:37:08",
+          "top": [
+            {
+              "rank": 1,
+              "name": "Carly Chavez Gomez, Ashton Conley",
+              "time": "1:02:11",
+              "country": null,
+              "ageGroup": "30-34"
+            },
+            {
+              "rank": 2,
+              "name": "Courtney Jones, Kimberly Mendez",
+              "time": "1:02:34",
+              "country": null,
+              "ageGroup": "25-29"
+            },
+            {
+              "rank": 3,
+              "name": "Shannon Key, Markel Sandford",
+              "time": "1:04:54",
+              "country": null,
+              "ageGroup": "35-39"
+            },
+            {
+              "rank": 4,
+              "name": "Jessica Cole, Brittnei Schaeffler",
+              "time": "1:06:10",
+              "country": null,
+              "ageGroup": "30-34"
+            },
+            {
+              "rank": 5,
+              "name": "Malea Lunt, Jaden Bailey",
+              "time": "1:06:16",
+              "country": null,
+              "ageGroup": "30-34"
+            },
+            {
+              "rank": 6,
+              "name": "Gianna Diliberto, Clara RIggle",
+              "time": "1:06:17",
+              "country": null,
+              "ageGroup": "25-29"
+            },
+            {
+              "rank": 7,
+              "name": "Vanessa Peterson, Natalie Winblad",
+              "time": "1:06:37",
+              "country": null,
+              "ageGroup": "35-39"
+            },
+            {
+              "rank": 8,
+              "name": "Danielle McKenzie, Emily Knous",
+              "time": "1:06:45",
+              "country": null,
+              "ageGroup": "30-34"
+            },
+            {
+              "rank": 9,
+              "name": "Paloma Borbon, Megan Fortier",
+              "time": "1:06:47",
+              "country": null,
+              "ageGroup": "16-24"
+            },
+            {
+              "rank": 10,
+              "name": "Lauren Song, Caitlin Neapole",
+              "time": "1:06:51",
+              "country": null,
+              "ageGroup": "25-29"
+            }
+          ]
+        },
+        {
+          "division": "Team Relay Men",
+          "sex": "M",
+          "sourceIds": [
+            "HMR_LR3MS4JI1A6B"
+          ],
+          "note": null,
+          "isTeam": true,
+          "fieldSize": 75,
+          "fieldSizeExact": true,
+          "fastestTime": "0:52:22",
+          "medianTime": "1:19:02",
+          "top": [
+            {
+              "rank": 1,
+              "name": "Alexander Tremaine, Serhad Ketsamanian, Alex Partow, Giovanni Sabatasso",
+              "time": "0:52:22",
+              "country": null,
+              "ageGroup": "U40"
+            },
+            {
+              "rank": 2,
+              "name": "Michael Garcia, Dustin Needham, Cesar Rangel, Nate Gonzales",
+              "time": "0:55:33",
+              "country": null,
+              "ageGroup": "U40"
+            },
+            {
+              "rank": 3,
+              "name": "Borce Atanasov, Oscar Eberle, Juan Krispin, Xavier Barrett",
+              "time": "0:56:34",
+              "country": null,
+              "ageGroup": "U40"
+            },
+            {
+              "rank": 4,
+              "name": "Paul Kaup, Jacob Shaw, Benett Kaup, Dominic Popolizio",
+              "time": "0:56:46",
+              "country": null,
+              "ageGroup": "40+"
+            },
+            {
+              "rank": 5,
+              "name": "Daniel Baek, Matt Moslenko, Adan Martinez, Jasson Castro",
+              "time": "0:57:02",
+              "country": null,
+              "ageGroup": "U40"
+            },
+            {
+              "rank": 6,
+              "name": "Jonathan Hosmer, Blake Nuttall, Sean Vintinner, Jim Koomprapun",
+              "time": "0:59:34",
+              "country": null,
+              "ageGroup": "40+"
+            },
+            {
+              "rank": 7,
+              "name": "Joowon Ahn, Aaron Kim, Taeju Ko, Ty King",
+              "time": "1:00:26",
+              "country": null,
+              "ageGroup": "U40"
+            },
+            {
+              "rank": 8,
+              "name": "Timothy Hicks, Tony Romero, Brandon Huff, James Vandergriff",
+              "time": "1:00:56",
+              "country": null,
+              "ageGroup": "40+"
+            },
+            {
+              "rank": 9,
+              "name": "Travis Almazan, Josue Bermudez, Jonathon Bennett, Matthew Laoretti",
+              "time": "1:02:46",
+              "country": null,
+              "ageGroup": "U40"
+            },
+            {
+              "rank": 10,
+              "name": "CJ Epstein, Jeff Bristol, Teddy Bristol, Corey King",
+              "time": "1:03:58",
+              "country": null,
+              "ageGroup": "U40"
+            }
+          ]
+        },
+        {
+          "division": "Team Relay Women",
+          "sex": "W",
+          "sourceIds": [
+            "HMR_LR3MS4JI1A6B"
+          ],
+          "note": null,
+          "isTeam": true,
+          "fieldSize": 89,
+          "fieldSizeExact": true,
+          "fastestTime": "1:04:27",
+          "medianTime": "1:33:40",
+          "top": [
+            {
+              "rank": 1,
+              "name": "Jordan Boyd, Madison Russell, Delayna Waite, Jennifer Hordemann",
+              "time": "1:04:27",
+              "country": null,
+              "ageGroup": "U40"
+            },
+            {
+              "rank": 2,
+              "name": "Megan Auerbach, Katelyn McSkane, Jamie Wren, Mackenzie Beck",
+              "time": "1:06:14",
+              "country": null,
+              "ageGroup": "U40"
+            },
+            {
+              "rank": 3,
+              "name": "Krista Confer, Ashleigh Voychick, Lindsay Chesney, Kat Gunsur-Smith",
+              "time": "1:06:34",
+              "country": null,
+              "ageGroup": "40+"
+            },
+            {
+              "rank": 4,
+              "name": "Mariel Chiang, Dana Engebreth, Kaylie Clemenza, Ellen Overby",
+              "time": "1:06:51",
+              "country": null,
+              "ageGroup": "U40"
+            },
+            {
+              "rank": 5,
+              "name": "Allie Trzaska, Shannon Hennessy, Gabrielle Vagnozzi, Alexandra Devine",
+              "time": "1:08:39",
+              "country": null,
+              "ageGroup": "U40"
+            },
+            {
+              "rank": 6,
+              "name": "Kate DeTrempe, Brittney Moore, Kaylin Deutscher, Katie Thomas",
+              "time": "1:10:42",
+              "country": null,
+              "ageGroup": "U40"
+            },
+            {
+              "rank": 7,
+              "name": "Rachel Zazzera, Leah Lopez, Marlyn Huerta, Felicia Margiye",
+              "time": "1:11:32",
+              "country": null,
+              "ageGroup": "U40"
+            },
+            {
+              "rank": 8,
+              "name": "Natalie Swall, Dana Smith, Sydney Reeve, Cassandra Mielak",
+              "time": "1:13:18",
+              "country": null,
+              "ageGroup": "40+"
+            },
+            {
+              "rank": 9,
+              "name": "Sarah Perry, Nicole Katsin, Arielle Lehmann, Catherine Nickel",
+              "time": "1:13:30",
+              "country": null,
+              "ageGroup": "40+"
+            },
+            {
+              "rank": 10,
+              "name": "Mackenzie Dolan, Renae Meza, Chelsea Haukom, Cassandra Faddis",
+              "time": "1:14:06",
+              "country": null,
+              "ageGroup": "U40"
+            }
+          ]
+        }
+      ],
+      "previousSyncedAt": null
+    },
+    "2026/milan": {
+      "slug": "milan",
+      "year": 2026,
+      "city": "Milan",
+      "season": "season-9",
+      "syncedAt": "2026-12-07",
+      "raceEndDate": "2026-12-06",
+      "totalFinishers": 11109,
+      "divisions": [
+        {
+          "division": "Pro Men",
+          "sex": "M",
+          "sourceIds": [
+            "HPRO_LR3MS4JI1A7F"
+          ],
+          "note": null,
+          "isTeam": false,
+          "fieldSize": 688,
+          "fieldSizeExact": true,
+          "fastestTime": "0:55:13",
+          "medianTime": "1:17:49",
+          "top": [
+            {
+              "rank": 1,
+              "name": "Tomas (CZE) Tvrdik",
+              "time": "0:55:13",
+              "country": "CZE",
+              "ageGroup": "40-44"
+            },
+            {
+              "rank": 2,
+              "name": "Krystian Patryk (POL) Poremba",
+              "time": "0:55:35",
+              "country": "POL",
+              "ageGroup": "30-34"
+            },
+            {
+              "rank": 3,
+              "name": "Jacques (ENG) Hladkyj",
+              "time": "0:57:19",
+              "country": "ENG",
+              "ageGroup": "25-29"
+            },
+            {
+              "rank": 4,
+              "name": "Tiziano (SUI) Pedrocchi",
+              "time": "0:57:23",
+              "country": "SUI",
+              "ageGroup": "25-29"
+            },
+            {
+              "rank": 5,
+              "name": "Gaetan (FRA) Gianni",
+              "time": "0:57:34",
+              "country": "FRA",
+              "ageGroup": "16-24"
+            },
+            {
+              "rank": 6,
+              "name": "Lucas (FRA) Lamoureux",
+              "time": "0:57:36",
+              "country": "FRA",
+              "ageGroup": "30-34"
+            },
+            {
+              "rank": 7,
+              "name": "Joao (POR) Almeida",
+              "time": "0:57:42",
+              "country": "POR",
+              "ageGroup": "30-34"
+            },
+            {
+              "rank": 8,
+              "name": "Benjamin (BEL) Desmet",
+              "time": "0:57:43",
+              "country": "BEL",
+              "ageGroup": "25-29"
+            },
+            {
+              "rank": 9,
+              "name": "Leonardo (ITA) Tabarelli",
+              "time": "0:58:07",
+              "country": "ITA",
+              "ageGroup": "25-29"
+            },
+            {
+              "rank": 10,
+              "name": "Rafał (POL) Bojarski",
+              "time": "0:58:11",
+              "country": "POL",
+              "ageGroup": "30-34"
+            }
+          ]
+        },
+        {
+          "division": "Pro Women",
+          "sex": "W",
+          "sourceIds": [
+            "HPRO_LR3MS4JI1A7F"
+          ],
+          "note": null,
+          "isTeam": false,
+          "fieldSize": 201,
+          "fieldSizeExact": true,
+          "fastestTime": "0:57:22",
+          "medianTime": "1:22:51",
+          "top": [
+            {
+              "rank": 1,
+              "name": "Elodie (FRA) Ravera",
+              "time": "0:57:22",
+              "country": "FRA",
+              "ageGroup": "30-34"
+            },
+            {
+              "rank": 2,
+              "name": "Caitlin (ENG) Tweed",
+              "time": "1:00:30",
+              "country": "ENG",
+              "ageGroup": "16-24"
+            },
+            {
+              "rank": 3,
+              "name": "Gloria (ITA) Corbetta",
+              "time": "1:02:33",
+              "country": "ITA",
+              "ageGroup": "30-34"
+            },
+            {
+              "rank": 4,
+              "name": "Megan (GBR) Cox",
+              "time": "1:04:28",
+              "country": "GBR",
+              "ageGroup": "25-29"
+            },
+            {
+              "rank": 5,
+              "name": "Katja (GER) Bauerle",
+              "time": "1:05:06",
+              "country": "GER",
+              "ageGroup": "16-24"
+            },
+            {
+              "rank": 6,
+              "name": "Paula (MLT) Grech",
+              "time": "1:05:32",
+              "country": "MLT",
+              "ageGroup": "30-34"
+            },
+            {
+              "rank": 7,
+              "name": "Iza (NED) Tulkens",
+              "time": "1:05:36",
+              "country": "NED",
+              "ageGroup": "25-29"
+            },
+            {
+              "rank": 8,
+              "name": "Viola (GER) Oberlander",
+              "time": "1:06:22",
+              "country": "GER",
+              "ageGroup": "35-39"
+            },
+            {
+              "rank": 9,
+              "name": "Juan-Marie (RSA) Herbst",
+              "time": "1:06:46",
+              "country": "RSA",
+              "ageGroup": "30-34"
+            },
+            {
+              "rank": 10,
+              "name": "Georgina (GBR) Wood",
+              "time": "1:06:51",
+              "country": "GBR",
+              "ageGroup": "35-39"
+            }
+          ]
+        },
+        {
+          "division": "Open Men",
+          "sex": "M",
+          "sourceIds": [
+            "H_MXP26_OVERALL"
+          ],
+          "note": null,
+          "isTeam": false,
+          "fieldSize": 3527,
+          "fieldSizeExact": true,
+          "fastestTime": "0:58:00",
+          "medianTime": "1:24:33",
+          "top": [
+            {
+              "rank": 1,
+              "name": "Claudio Marco (ITA) Mazzola",
+              "time": "0:58:00",
+              "country": "ITA",
+              "ageGroup": "30-34"
+            },
+            {
+              "rank": 2,
+              "name": "Liam (GBR) Shallicker",
+              "time": "0:58:48",
+              "country": "GBR",
+              "ageGroup": "30-34"
+            },
+            {
+              "rank": 3,
+              "name": "Davy (NED) Agterhof",
+              "time": "0:58:56",
+              "country": "NED",
+              "ageGroup": "30-34"
+            },
+            {
+              "rank": 4,
+              "name": "Adam (GBR) Bailey",
+              "time": "0:58:57",
+              "country": "GBR",
+              "ageGroup": "35-39"
+            },
+            {
+              "rank": 5,
+              "name": "theo (FRA) chatelier",
+              "time": "0:59:15",
+              "country": "FRA",
+              "ageGroup": "30-34"
+            },
+            {
+              "rank": 6,
+              "name": "Andrea (SMR) Gorini",
+              "time": "0:59:19",
+              "country": "SMR",
+              "ageGroup": "25-29"
+            },
+            {
+              "rank": 7,
+              "name": "Mattia (ITA) Gecaj",
+              "time": "0:59:25",
+              "country": "ITA",
+              "ageGroup": "30-34"
+            },
+            {
+              "rank": 8,
+              "name": "Leonardo (POR) Perez",
+              "time": "0:59:31",
+              "country": "POR",
+              "ageGroup": "25-29"
+            },
+            {
+              "rank": 9,
+              "name": "Rory (SCO) Crighton",
+              "time": "0:59:33",
+              "country": "SCO",
+              "ageGroup": "35-39"
+            },
+            {
+              "rank": 10,
+              "name": "Edoardo (ITA) Raspino",
+              "time": "0:59:38",
+              "country": "ITA",
+              "ageGroup": "16-24"
+            }
+          ]
+        },
+        {
+          "division": "Open Women",
+          "sex": "W",
+          "sourceIds": [
+            "H_MXP26_OVERALL"
+          ],
+          "note": null,
+          "isTeam": false,
+          "fieldSize": 1513,
+          "fieldSizeExact": true,
+          "fastestTime": "1:03:30",
+          "medianTime": "1:31:29",
+          "top": [
+            {
+              "rank": 1,
+              "name": "Francesca (ITA) Toschi",
+              "time": "1:03:30",
+              "country": "ITA",
+              "ageGroup": "35-39"
+            },
+            {
+              "rank": 2,
+              "name": "Elisabeth (AUT) Niedereder",
+              "time": "1:03:38",
+              "country": "AUT",
+              "ageGroup": "40-44"
+            },
+            {
+              "rank": 3,
+              "name": "Nora (ESP) zoubai",
+              "time": "1:04:17",
+              "country": "ESP",
+              "ageGroup": "25-29"
+            },
+            {
+              "rank": 4,
+              "name": "Charlotte (FRA) Hirtz",
+              "time": "1:04:27",
+              "country": "FRA",
+              "ageGroup": "25-29"
+            },
+            {
+              "rank": 5,
+              "name": "Angélique (SUI) Schaad",
+              "time": "1:05:19",
+              "country": "SUI",
+              "ageGroup": "30-34"
+            },
+            {
+              "rank": 6,
+              "name": "Margherita (ITA) Bissi",
+              "time": "1:07:07",
+              "country": "ITA",
+              "ageGroup": "30-34"
+            },
+            {
+              "rank": 7,
+              "name": "Rita (LTU) Mazukelyte",
+              "time": "1:07:34",
+              "country": "LTU",
+              "ageGroup": "40-44"
+            },
+            {
+              "rank": 8,
+              "name": "Giulia (ITA) Contini",
+              "time": "1:07:35",
+              "country": "ITA",
+              "ageGroup": "16-24"
+            },
+            {
+              "rank": 9,
+              "name": "Aliyah (SUI) Abetel",
+              "time": "1:07:38",
+              "country": "SUI",
+              "ageGroup": "16-24"
+            },
+            {
+              "rank": 10,
+              "name": "Helena (GBR) Dicostanzo",
+              "time": "1:07:41",
+              "country": "GBR",
+              "ageGroup": "16-24"
+            }
+          ]
+        },
+        {
+          "division": "Pro Doubles Men",
+          "sex": "M",
+          "sourceIds": [
+            "HDP_LR3MS4JI1A80"
+          ],
+          "note": null,
+          "isTeam": true,
+          "fieldSize": 439,
+          "fieldSizeExact": true,
+          "fastestTime": "0:50:41",
+          "medianTime": "1:06:43",
+          "top": [
+            {
+              "rank": 1,
+              "name": "Gaetan Gianni, Gregory Pereira",
+              "time": "0:50:41",
+              "country": null,
+              "ageGroup": "25-29"
+            },
+            {
+              "rank": 2,
+              "name": "Dimitry Martins, Olivier Jouve",
+              "time": "0:50:57",
+              "country": null,
+              "ageGroup": "30-34"
+            },
+            {
+              "rank": 3,
+              "name": "Antoine Reisdorffer, Axel Montreuil",
+              "time": "0:51:15",
+              "country": null,
+              "ageGroup": "25-29"
+            },
+            {
+              "rank": 4,
+              "name": "Diogo Tapado, José Ribeiro",
+              "time": "0:51:27",
+              "country": null,
+              "ageGroup": "25-29"
+            },
+            {
+              "rank": 5,
+              "name": "Pablo Valverde Reyes, Luis Garcia Rubio",
+              "time": "0:52:08",
+              "country": null,
+              "ageGroup": "25-29"
+            },
+            {
+              "rank": 6,
+              "name": "Gioele Patroni, Samuele Carlo Ayrton Abrami",
+              "time": "0:52:53",
+              "country": null,
+              "ageGroup": "25-29"
+            },
+            {
+              "rank": 7,
+              "name": "Jack Waugh, Matthew McDowell",
+              "time": "0:53:00",
+              "country": null,
+              "ageGroup": "25-29"
+            },
+            {
+              "rank": 8,
+              "name": "Matteo Solari, Yacine Bennafla",
+              "time": "0:53:11",
+              "country": null,
+              "ageGroup": "25-29"
+            },
+            {
+              "rank": 9,
+              "name": "Valentin Gamba Dondich, Mauro Adriel Lauria",
+              "time": "0:53:16",
+              "country": null,
+              "ageGroup": "35-39"
+            },
+            {
+              "rank": 10,
+              "name": "Florian Gast, Peter Schiller",
+              "time": "0:53:22",
+              "country": null,
+              "ageGroup": "35-39"
+            }
+          ]
+        },
+        {
+          "division": "Pro Doubles Women",
+          "sex": "W",
+          "sourceIds": [
+            "HDP_LR3MS4JI1A80"
+          ],
+          "note": null,
+          "isTeam": true,
+          "fieldSize": 126,
+          "fieldSizeExact": true,
+          "fastestTime": "0:56:56",
+          "medianTime": "1:13:17",
+          "top": [
+            {
+              "rank": 1,
+              "name": "Anna-Lena Schreijäg, Viola Oberländer",
+              "time": "0:56:56",
+              "country": null,
+              "ageGroup": "30-34"
+            },
+            {
+              "rank": 2,
+              "name": "Veronika Hynková, Tereza Schejbalová",
+              "time": "0:58:04",
+              "country": null,
+              "ageGroup": "25-29"
+            },
+            {
+              "rank": 3,
+              "name": "Ludovica Midei, Fabrizia Midei",
+              "time": "0:58:07",
+              "country": null,
+              "ageGroup": "30-34"
+            },
+            {
+              "rank": 4,
+              "name": "Sabina Doronzo, Silvia Di Rocco",
+              "time": "1:00:18",
+              "country": null,
+              "ageGroup": "25-29"
+            },
+            {
+              "rank": 5,
+              "name": "Dzintra Grech, Katrina Vella",
+              "time": "1:00:54",
+              "country": null,
+              "ageGroup": "30-34"
+            },
+            {
+              "rank": 6,
+              "name": "Sara Gandola, Camilla Tavecchio",
+              "time": "1:01:01",
+              "country": null,
+              "ageGroup": "25-29"
+            },
+            {
+              "rank": 7,
+              "name": "Carlotta Federica Montanera, Valentina Alessi",
+              "time": "1:02:52",
+              "country": null,
+              "ageGroup": "35-39"
+            },
+            {
+              "rank": 8,
+              "name": "Camille Tillmanns, Sonia Gilli",
+              "time": "1:03:29",
+              "country": null,
+              "ageGroup": "30-34"
+            },
+            {
+              "rank": 9,
+              "name": "Eloïse Delfosse, Apolline Le Cann",
+              "time": "1:03:36",
+              "country": null,
+              "ageGroup": "25-29"
+            },
+            {
+              "rank": 10,
+              "name": "Natacha Ribeiro, Naïma Garcia Casillas",
+              "time": "1:03:39",
+              "country": null,
+              "ageGroup": "30-34"
+            }
+          ]
+        },
+        {
+          "division": "Doubles Men",
+          "sex": "M",
+          "sourceIds": [
+            "HD_MXP26_OVERALL"
+          ],
+          "note": null,
+          "isTeam": true,
+          "fieldSize": 2421,
+          "fieldSizeExact": true,
+          "fastestTime": "0:53:49",
+          "medianTime": "1:14:00",
+          "top": [
+            {
+              "rank": 1,
+              "name": "Alex Guarino, Victor Kavassaki Pimentel",
+              "time": "0:53:49",
+              "country": null,
+              "ageGroup": "30-34"
+            },
+            {
+              "rank": 2,
+              "name": "DYLAN CARUSO, Manuel Licci",
+              "time": "0:53:59",
+              "country": null,
+              "ageGroup": "30-34"
+            },
+            {
+              "rank": 3,
+              "name": "Michele Artuso, Mattia Gecaj",
+              "time": "0:54:07",
+              "country": null,
+              "ageGroup": "30-34"
+            },
+            {
+              "rank": 4,
+              "name": "Samuel Belhumeur, Louis Curti",
+              "time": "0:54:22",
+              "country": null,
+              "ageGroup": "16-24"
+            },
+            {
+              "rank": 5,
+              "name": "Jay Hudson, Lewis Thomson",
+              "time": "0:54:31",
+              "country": null,
+              "ageGroup": "16-24"
+            },
+            {
+              "rank": 6,
+              "name": "Julien Maillot, Emile Zortea",
+              "time": "0:54:33",
+              "country": null,
+              "ageGroup": "30-34"
+            },
+            {
+              "rank": 7,
+              "name": "Davide Giampietro, Nicholas Buccellato",
+              "time": "0:54:43",
+              "country": null,
+              "ageGroup": "30-34"
+            },
+            {
+              "rank": 8,
+              "name": "Tom Kelbrick, Jack Kelbrick",
+              "time": "0:55:18",
+              "country": null,
+              "ageGroup": "30-34"
+            },
+            {
+              "rank": 9,
+              "name": "David Guzzardi, Alessandro Iacobucci",
+              "time": "0:55:35",
+              "country": null,
+              "ageGroup": "35-39"
+            },
+            {
+              "rank": 10,
+              "name": "Fabio Arcangeletti, Riccardo Bergami",
+              "time": "0:55:36",
+              "country": null,
+              "ageGroup": "16-24"
+            }
+          ]
+        },
+        {
+          "division": "Doubles Women",
+          "sex": "W",
+          "sourceIds": [
+            "HD_MXP26_OVERALL"
+          ],
+          "note": null,
+          "isTeam": true,
+          "fieldSize": 2003,
+          "fieldSizeExact": true,
+          "fastestTime": "0:57:04",
+          "medianTime": "1:24:36",
+          "top": [
+            {
+              "rank": 1,
+              "name": "Christine Santi, Francesca Bertoni",
+              "time": "0:57:04",
+              "country": null,
+              "ageGroup": "30-34"
+            },
+            {
+              "rank": 2,
+              "name": "Lisa Strappato, Priscilla Binci",
+              "time": "1:00:44",
+              "country": null,
+              "ageGroup": "25-29"
+            },
+            {
+              "rank": 3,
+              "name": "Ashley Mcegan, Gabriella Neilson",
+              "time": "1:02:34",
+              "country": null,
+              "ageGroup": "30-34"
+            },
+            {
+              "rank": 4,
+              "name": "Isabella Goodwin, Natalie Falshaw",
+              "time": "1:03:20",
+              "country": null,
+              "ageGroup": "25-29"
+            },
+            {
+              "rank": 5,
+              "name": "Gwennaëlle Paquentin, Alizée Gadel",
+              "time": "1:03:23",
+              "country": null,
+              "ageGroup": "25-29"
+            },
+            {
+              "rank": 6,
+              "name": "Michelle Sheehan, Maïté Scherer",
+              "time": "1:04:01",
+              "country": null,
+              "ageGroup": "25-29"
+            },
+            {
+              "rank": 7,
+              "name": "Marlene Dessarzin, Eve Rochat",
+              "time": "1:04:01",
+              "country": null,
+              "ageGroup": "45-49"
+            },
+            {
+              "rank": 8,
+              "name": "Valentina Morelli, Lara Awwad",
+              "time": "1:04:18",
+              "country": null,
+              "ageGroup": "30-34"
+            },
+            {
+              "rank": 9,
+              "name": "Sofia Bellina, Pascale Geissberger",
+              "time": "1:04:25",
+              "country": null,
+              "ageGroup": "25-29"
+            },
+            {
+              "rank": 10,
+              "name": "Matilde Solari, Sabina Renzi",
+              "time": "1:04:26",
+              "country": null,
+              "ageGroup": "25-29"
+            }
+          ]
+        },
+        {
+          "division": "Team Relay Men",
+          "sex": "M",
+          "sourceIds": [
+            "HMR_LR3MS4JI1A7E"
+          ],
+          "note": null,
+          "isTeam": true,
+          "fieldSize": 67,
+          "fieldSizeExact": true,
+          "fastestTime": "0:51:22",
+          "medianTime": "1:10:30",
+          "top": [
+            {
+              "rank": 1,
+              "name": "Jack Thompson, Kris McSherry, Ross Young, Adam Young",
+              "time": "0:51:22",
+              "country": null,
+              "ageGroup": "U40"
+            },
+            {
+              "rank": 2,
+              "name": "Davide Scaletta, Andrea Girolamo Ceresia, Davide Migliore, Marco Tambè",
+              "time": "0:52:26",
+              "country": null,
+              "ageGroup": "U40"
+            },
+            {
+              "rank": 3,
+              "name": "Luca Maselli, Leonardo Dina, Luca Przekoracki, Salvatore Giardino",
+              "time": "0:52:56",
+              "country": null,
+              "ageGroup": "U40"
+            },
+            {
+              "rank": 4,
+              "name": "Samar Nakchi, Claudio Marco Mazzola, Isacco Martufi, Federico Scuteri",
+              "time": "0:54:08",
+              "country": null,
+              "ageGroup": "U40"
+            },
+            {
+              "rank": 5,
+              "name": "Simone Ceddia, Guglielmo Platania, MICHELE PROVERA, Thomas Molgora",
+              "time": "0:54:35",
+              "country": null,
+              "ageGroup": "U40"
+            },
+            {
+              "rank": 6,
+              "name": "Gioele Arreghini, Jamal Allen, Pietro Picozzi, Gaetano Fidanzati",
+              "time": "0:54:59",
+              "country": null,
+              "ageGroup": "U40"
+            },
+            {
+              "rank": 7,
+              "name": "Alexander Reich, Gordon Bieling, Marko Ahnert, Fabian Fuhrmann",
+              "time": "0:55:12",
+              "country": null,
+              "ageGroup": "40+"
+            },
+            {
+              "rank": 8,
+              "name": "Marco Sasso, Luigi Iazzi, Valentino Forlati, Matteo Meneghetti",
+              "time": "0:57:15",
+              "country": null,
+              "ageGroup": "U40"
+            },
+            {
+              "rank": 9,
+              "name": "Kevin Maurel, Baptiste Theil, Lucas Revol-bourgeois, Filipp Occelli",
+              "time": "0:57:17",
+              "country": null,
+              "ageGroup": "U40"
+            },
+            {
+              "rank": 10,
+              "name": "Bryce David Dong, Nicolo Gattorna, Fadel Ndiaye, Giacomo Garassino",
+              "time": "0:57:33",
+              "country": null,
+              "ageGroup": "U40"
+            }
+          ]
+        },
+        {
+          "division": "Team Relay Women",
+          "sex": "W",
+          "sourceIds": [
+            "HMR_LR3MS4JI1A7E"
+          ],
+          "note": null,
+          "isTeam": true,
+          "fieldSize": 124,
+          "fieldSizeExact": true,
+          "fastestTime": "1:00:06",
+          "medianTime": "1:25:14",
+          "top": [
+            {
+              "rank": 1,
+              "name": "Melody Exhenry, Camille Tillmanns, Sonia Gilli, Emily Banks",
+              "time": "1:00:06",
+              "country": null,
+              "ageGroup": "40+"
+            },
+            {
+              "rank": 2,
+              "name": "Greta Panin, Francesca Chilin, Gaia Vernero, Desiree Barbesino",
+              "time": "1:04:08",
+              "country": null,
+              "ageGroup": "U40"
+            },
+            {
+              "rank": 3,
+              "name": "Manuela Seccia, Martina Mikaela Grado, Silvia Frattini, Caterina Piccirilli",
+              "time": "1:05:00",
+              "country": null,
+              "ageGroup": "U40"
+            },
+            {
+              "rank": 4,
+              "name": "Alice Maria Clerici, Serena Nicosia, Silvia Nervi, Anna Iamundo De Cumis",
+              "time": "1:05:30",
+              "country": null,
+              "ageGroup": "40+"
+            },
+            {
+              "rank": 5,
+              "name": "Méghan Guilhot, Noémie Désiage, Tatiana Dufaux, Julie Marguerat",
+              "time": "1:05:34",
+              "country": null,
+              "ageGroup": "U40"
+            },
+            {
+              "rank": 6,
+              "name": "Chiarastella Leone, Paola Fortelli, Miranda Belli, Elena Macciò",
+              "time": "1:06:04",
+              "country": null,
+              "ageGroup": "U40"
+            },
+            {
+              "rank": 7,
+              "name": "Martina Burazer, Tadea Halilović, Tea Softić, Ana Zdarilek",
+              "time": "1:06:56",
+              "country": null,
+              "ageGroup": "U40"
+            },
+            {
+              "rank": 8,
+              "name": "Johanna Ryhtä, Janni Lehtinen, Maija Kemppainen, Iina Ranta",
+              "time": "1:07:52",
+              "country": null,
+              "ageGroup": "U40"
+            },
+            {
+              "rank": 9,
+              "name": "Lisa Mebarki, Karel Colibert, Laura Pliskal, Laura Mercier",
+              "time": "1:08:43",
+              "country": null,
+              "ageGroup": "U40"
+            },
+            {
+              "rank": 10,
+              "name": "Alessia Salaris, Margherita Bianchi, Alessandra Carlà, Carlotta Bianchi",
+              "time": "1:09:00",
               "country": null,
               "ageGroup": "U40"
             }
